@@ -1,0 +1,7 @@
+# Input/Output files
+*.in
+*.out
+
+# Common Backups
+*-old.c
+
